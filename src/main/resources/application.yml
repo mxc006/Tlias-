@@ -4,16 +4,22 @@ spring:
 
   #配置数据连接信息
   datasource:
-    url: jdbc:mysql://mysql:3306/tlias
+    url: jdbc:mysql://localhost:3306/tlias
     driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
-    password: 123
+    password: 1234
   servlet:
     multipart:
       #单个文件大小
       max-file-size: 10MB
       #总文件大小（包括文件和表单数据）
       max-request-size: 100MB
+  data:
+    redis:
+      host: 192.168.100.128
+      port: 6379
+      password: 1234
+      database: 0
 
 
 #配置mybatis的日志输出
